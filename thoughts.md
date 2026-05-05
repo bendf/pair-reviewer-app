@@ -46,3 +46,8 @@ Active queue is all non-terminal items:
 
  - Spin up next.js app? Two routes, load data from json file. Only have an hour so getting fancy with dev seems silly.
  - How to store persistent state? Simplest solution would be just serialize back to JSON file. OR store in browser local storage? File storage is better approximation to how we'd really do it with some backing db.
+
+
+Some tests would be nice, but probably no time. Maybe some units?
+
+Normally I'd spin up a storybook to play with components, but I don't wanna faff around if theres some issue setting it up, so I'll just play with the components as I go.
