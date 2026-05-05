@@ -1,5 +1,5 @@
 
-import seed_data from "../../../data/review_items.json";
+import seed_data from "./review_items.json";
 import Queue from "./Queue";
 
 export default async function Home() {

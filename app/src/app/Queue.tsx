@@ -31,10 +31,7 @@ export default function Base({seed_data}: Props) {
 
     const [data, setData] = useState(seed_data);
 
-
-
     const active_items = data.filter(item => ACTIVE_STATUSES.includes(item.status))
-
 
     // TODO: These are probably in inverted order.
     const ordered_items = active_items.toSorted((a,b) => {
